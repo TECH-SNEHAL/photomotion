@@ -27,7 +27,7 @@ I designed, built and run the whole product on my own: the website, the AR scann
 ## Engineering highlights
 
 - **Built for big events:** load-tested with k6 for a 10,000-student college event (25 scans per second with 0 errors). Each scan was cut to 4 requests, and file copies are served from the edge.
-- **Two AR engines:** an 8th Wall image-tracking engine and TraceAR, compared side by side on real phones and chosen automatically per device.
+- **Fast image tracking:** AR engines were tested side by side on real phones, and the best one is chosen automatically for each device.
 - **Smooth on mid-range phones:** video and music keep playing through short tracking losses and stop together, so the experience doesn't flicker when a hand shakes.
 - **Security:** Supabase Row Level Security on every table, rate limits and a spam budget in the Cloudflare Worker, a 6-second database timeout, and HTTPS-only redirects.
 - **SEO:** separate landing pages per use case, a sitemap, structured FAQs and Search Console set up.
@@ -37,7 +37,7 @@ I designed, built and run the whole product on my own: the website, the AR scann
 | Area | Tools |
 | --- | --- |
 | Frontend | React, Vite, Tailwind CSS, React Router |
-| AR and 3D | 8th Wall engine, TraceAR SDK, three.js |
+| AR and 3D | WebAR image tracking, TraceAR SDK, three.js |
 | Backend | Cloudflare Workers, Cloudflare R2 storage |
 | Database and auth | Supabase (PostgreSQL, Auth, Row Level Security, SQL migrations) |
 | Payments and email | Cashfree, Resend |
